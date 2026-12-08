@@ -1,0 +1,66 @@
+{
+  "provider_type": "kemplm",
+  "repository": "certimate-go/plugin-provider-kemplm-deployer",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "source_commit": "6129a4f8f4549c9b9475c6bc2346fcc9be6b077c",
+  "build_run_id": "48039805919",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 5839461,
+      "sha256": "cf7a751b2c744cca7aa251fabea35760c8f38b843f36abd8711513cf9b750cf0"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5513746,
+      "sha256": "eccb7427fd03fcf1c75c723068412e05b6daf91efcb9671194e188ed93a6cb43"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 5821602,
+      "sha256": "707b028c2b935d26bb6c40bf4be1a0ffad0ac777c236ed7494a0a527b5d504c0"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5497866,
+      "sha256": "cb15515c8a9d497df883bb50633e2f0732e18e560b8d626042ed1693e813a48c"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5246632,
+      "sha256": "08b511a2a9955738c765b810a7a98482963a4c5d4a6684883cdfba1744cf17c0"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5604006,
+      "sha256": "12e657480d6e1e0950d4da008ade2fb96c9b0850d8682645f5337ea5fb311729"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 5964134,
+      "sha256": "1358d577635347d212eb57f923b1acbba811f379cbd66cbca9cc8d4ef1c04070"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5335160,
+      "sha256": "e30566d37704e4d72e41d00c9f01a9168e16562cc07a3942428efa6f3b843c0d"
+    }
+  ]
+}
