@@ -1,0 +1,16 @@
+{
+  "access_provider_type": "kemplm",
+  "binary": "kemplm.exe",
+  "capability": "deploy",
+  "category": "other",
+  "description": "Upload or replace an SSL certificate in the LoadMaster certificate store.",
+  "display_name_key": "plugin.kemplm.name",
+  "icon": "logo.png",
+  "priority": 100,
+  "protocol_version": 4,
+  "provider_type": "kemplm",
+  "usages": [
+    "hosting"
+  ],
+  "version": "0.1.0"
+}
