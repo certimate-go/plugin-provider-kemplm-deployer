@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "kemplm",
+  "category": "deploy",
+  "schema": {
+    "columns": [
+      {
+        "name": "certificateName",
+        "valueType": "text",
+        "labelKey": "plugin.kemplm.deploy.certificateName.label"
+      }
+    ]
+  }
+}

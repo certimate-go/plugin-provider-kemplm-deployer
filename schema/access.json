@@ -1,0 +1,39 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "kemplm",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "serverUrl",
+        "valueType": "text",
+        "labelKey": "plugin.kemplm.access.serverUrl.label",
+        "required": true,
+        "inputType": "url",
+        "validateWhen": [
+          {
+            "field": "serverUrl",
+            "op": "ne",
+            "values": [
+              ""
+            ],
+            "validator": "url"
+          }
+        ]
+      },
+      {
+        "name": "apiKey",
+        "valueType": "secret",
+        "labelKey": "plugin.kemplm.access.apiKey.label",
+        "required": true,
+        "secret": true
+      },
+      {
+        "name": "allowInsecureConnections",
+        "valueType": "switch",
+        "labelKey": "plugin.kemplm.access.allowInsecureConnections.label",
+        "default": false
+      }
+    ]
+  }
+}

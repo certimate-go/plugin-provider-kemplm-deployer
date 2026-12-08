@@ -1,0 +1,8 @@
+{
+  "plugin.kemplm.name": "Progress Kemp LoadMaster",
+  "plugin.kemplm.description": "上传或更新 LoadMaster 证书存储中的 SSL 证书。",
+  "plugin.kemplm.access.serverUrl.label": "服务地址",
+  "plugin.kemplm.access.apiKey.label": "API 密钥",
+  "plugin.kemplm.access.allowInsecureConnections.label": "跳过 TLS 证书校验",
+  "plugin.kemplm.deploy.certificateName.label": "证书名称（默认为证书域名）"
+}

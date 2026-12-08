@@ -1,0 +1,8 @@
+{
+  "plugin.kemplm.name": "Progress Kemp LoadMaster",
+  "plugin.kemplm.description": "Upload or replace an SSL certificate in the LoadMaster certificate store.",
+  "plugin.kemplm.access.serverUrl.label": "Server URL",
+  "plugin.kemplm.access.apiKey.label": "API key",
+  "plugin.kemplm.access.allowInsecureConnections.label": "Skip TLS certificate verification",
+  "plugin.kemplm.deploy.certificateName.label": "Certificate name (defaults to the certificate domain)"
+}
